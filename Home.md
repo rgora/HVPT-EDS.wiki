@@ -2,6 +2,8 @@
 
 The hybrid variational–perturbational interaction energy decomposition scheme (VP-EDS) was proposed independently by Gutowski et al.[1] and Sokalski et al.[2] in the late 1980s. Historically the first quantum chemical theory of intermolecular interactions which dates back to 1930s was due to London et al. and was based on the standard Rayleigh–Schrodinger perturbation expansion [3]. Even though its modern reformulation, namely the symmetry–adapted perturbation theory (SAPT) is nowadays probably the most advanced, elegant and successful approach in this field [3-4], the HVP–EDS scheme outlined below may still provide in certain cases a plausible alternative. Particularly in the case of extended systems, since due to its present implementation interfaced with the GAMESS software package [5] and taking advantage of the direct SCF approach and multi-core architecture.
 
+Below is a short outline of the underlying theoretical framework. There is also a Tutorial how to prepare and run the calculations.
+
 ### Partitioning of the interaction energy of a dimer ###
 
 The total interaction energy of a dimer, calculated by a supermolecular approach using the second–order Møller–Plesset perturbation theory (MP2), is partitioned into the Hartree–Fock (HF) and the electron correlation interaction energy components [1-4,6-11]:
