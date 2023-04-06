@@ -44,7 +44,7 @@ h2o-hoh.inp  h4o2.inp
 
 ## Analysis of the results
 
-After successful termination the essential data in the log files can be extracted using *geds.py* script
+After successful termination the essential data in the log files can be extracted using *geds.py* script (geds.py -h provides synopsis of all the options).
 
 ```bash
 > geds.py -e kJ h2o-hoh.log h4o2.log
