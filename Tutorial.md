@@ -11,7 +11,7 @@ Options:
 
 The following command should prepare a set of 2 input files, however, the script expects an input file template (in this case named *gamess.tmpl*).
 
-```
+```bash
 > xyz2eds.py h2o-hoh.xyz h4o2.xyz
 There's no gamess template. I'm punching one - please check
 ```
