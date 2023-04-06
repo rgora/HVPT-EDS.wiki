@@ -50,7 +50,7 @@ After successful termination the essential data in the log files can be extracte
 > geds.py -e kJ h2o-hoh.log h4o2.log
 ```
 
-This will generate *energies.txt* file, containing a table with interaction energy components in kJ/mol units.
+This will generate *energies.txt* file, containing a table with interaction energy components in kJ/mol units. A complete set of files used or produced in this tutorial is provided in the [examples](https://github.com/rgora/HVPT-EDS/tree/main/examples) folder.
 
 ```csv
 # File: h2o-hoh.log Run Title: EDS
