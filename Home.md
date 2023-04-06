@@ -1,44 +1,30 @@
-The hybrid variational–perturbational interaction energy decomposition scheme (VP-EDS) was proposed independently by Gutowski et al.[^1] and Sokalski et al.[^2] in the late 1980s. Historically the first quantum chemical theory of intermolecular interactions which dates back to 1930s was due to London et al. and was based on the stan- dard Rayleigh–Schrodinger perturbation expansion [3]. Even though its modern reformulation, namely the symmetry–adapted perturbation theory (SAPT) is nowadays probably the most advanced, elegant and successful approach in this field [^3][^4], we believe that the VP–EDS scheme outlined below may still provide in certain cases a plausible alternative. Particularly in the case of extended systems, since due to its present implementation and interfacing with the GAMESS software package [5] and taking advantage of the direct SCF approach and multi-core architecture, it allows to perform calculations for systems which are often far beyond the reach of other similar approaches. 
+## Hybrid Variational–Perturbational Interaction Energy Decomposition Scheme ##
 
-[^1]: R. W. Góra, W. Bartkowiak, S. Roszak and J. Leszczyński, A New Theoretical Insight into the Nature of Intermolecular Interactions in the Molecular Crystal of Urea, J. Chem. Phys., 2002, 117, 1031–1039.
-[^2]: R. W. Góra, W. Bartkowiak, S. Roszak and J. Leszczyński, Intermolecular Interactions in Solution: Elucidating the Influence of the Solvent, J. Chem. Phys., 2004, 120, 2802–2813.
+The hybrid variational–perturbational interaction energy decomposition scheme (VP-EDS) was proposed independently by Gutowski et al.[1] and Sokalski et al.[2] in the late 1980s. Historically the first quantum chemical theory of intermolecular interactions which dates back to 1930s was due to London et al. and was based on the standard Rayleigh–Schrodinger perturbation expansion [3]. Even though its modern reformulation, namely the symmetry–adapted perturbation theory (SAPT) is nowadays probably the most advanced, elegant and successful approach in this field [3-4], the HVP–EDS scheme outlined below may still provide in certain cases a plausible alternative. Particularly in the case of extended systems, since due to its present implementation interfaced with the GAMESS software package [5] and taking advantage of the direct SCF approach and multi-core architecture.
 
 ### Partitioning of the interaction energy of a dimer ###
 
 The total interaction energy of a dimer, calculated by a supermolecular approach using the second–order Møller–Plesset perturbation theory (MP2), is partitioned into the Hartree–Fock (HF) and the electron correlation interaction energy components:
-'''math
-    \Delta E^{\rm MP2} = \Delta E^{\rm HF} + \Delta E_{\rm corr}^{\rm MP2}.
-'''
+$$\Delta E^{\rm MP2} = \Delta E^{\rm HF} + \Delta E_{\rm corr}^{\rm MP2}.$$
 The HF term can be partitioned into the Heitler--London (HL) and the
-delocalization ($\Delta E^{\rm HF}_{\rm del}$) energy components.  The former
+delocalization energy components. The former
 involves the electrostatic interactions of unperturbed monomer charge
 densities, $\epsilon_{\rm el}^{\rm (10)}$, as well as the associated exchange
-repulsion $\Delta E_{\rm ex}^{\rm HL}$ and can be calculated after L{\"o}wdin
-\citep{lovdin-ap-v5-1956-p1} as a difference between the expectation value of
+repulsion $\Delta E_{\rm ex}^{\rm HL}$ and can be calculated after Lowdin
+as a difference between the expectation value of
 the Hamiltonian, defined as a sum of the free--monomer Hamiltonians
-$\mathcal{H}_i$ and $\mathcal{H}_j$ and the intermolecular perturbation
-$\mathcal{V}_{ij}$, for the wavefuncion given as an antysymmetrized Hartree
+$H_i$ and $H_j$ and the intermolecular perturbation
+$V_{ij}$, for the wavefunction given as an antysymmetrized Hartree
 product of monomers' wavefunctions and the sum of monomer energies:
-\begin{equation}
-\begin{split}
-    \Delta E^{\rm HL} & = N_{ij}^{HL}\left\langle
-    \mathcal{A}\Psi_i\Psi_j\right\rvert
-    \mathcal{H}_i + \mathcal{H}_j + \mathcal{V}_{ij} \left\lvert
-    \mathcal{A}\Psi_i\Psi_j\right\rangle \\
-    & - \left( E_i^{HF} + E_j^{HF} \right)
-\end{split}
-\end{equation} 
-where $N_{ij}^{HL}$ is the normalization constant.
+$$\Delta E^{\rm HL} = N_{ij}^{\rm HL}\left\langle A\Psi_i\Psi_j\right\rvert H_i + H_j + V_{ij} \left\lvert A\Psi_i\Psi_j\right\rangle - E_i^{\rm HF} - E_j^{\rm HF}$$
+where $N_{ij}^{\rm HL}$ is the normalization constant.
 The delocalization term is estimated as a difference between the HF and the HL
-interaction energies and encompasses the induction and the associated exchange
-effects due to the Pauli exclusion principle. 
-\begin{equation}
-\begin{split}
-    \Delta E^{\rm HF} & = \Delta E^{\rm HL} + \Delta E^{\rm HF}_{\rm del} \\ 
-                      & = \epsilon_{\rm el}^{\rm (10)} + \Delta E_{\rm ex}^{\rm HL}
-                        + \Delta E^{\rm HF}_{\rm del}
-\end{split}
-\end{equation}
+interaction energies
+$$\Delta E^{\rm HF} = \Delta E^{\rm HL} + \Delta E_{\rm del}^{\rm HF}$$ 
+ and encompasses the induction and the associated exchange
+effects due to the Pauli exclusion principle: 
+$$\Delta E^{\rm HF} = \epsilon_{\rm el}^{\rm (10)} + \Delta E_{\rm ex}^{\rm HL}
+                        + \Delta E^{\rm HF}_{\rm del} $$
 The second order electron correlation term, $\Delta E_{\rm corr}^{\rm MP2}$,
 includes the second order dispersion interaction, $\epsilon_{\rm disp}^{\rm
 (20)}$, as well as the electron correlation correction to the first order
