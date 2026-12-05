@@ -114,5 +114,5 @@ pure same-spin energy. See the [theory](Theory) for precise definitions.
 
 For larger aggregates, examine the body-resolved tables as well as the total.
 For solvent calculations, examine the `DG` tables and the complete environment
-specification. Add [SCS/RI options](SCS-and-RI) only to an executable containing
+specification. Add [SCS/RI options](Theory#scs-and-ri) only to an executable containing
 the corresponding update, and validate their effect for the chosen system.

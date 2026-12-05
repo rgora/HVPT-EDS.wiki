@@ -4,11 +4,10 @@ EDS combines a variational HF interaction-energy partition with correlation
 contributions identified through intermolecular perturbation theory. This wiki
 describes the maintained GAMESS integration, its public helpers and examples.
 
-- [Theory](Theory): HF, MP2 and many-body definitions.
+- [Theory](Theory): HF, MP2, many-body definitions, SCS and RI.
 - [Tutorial](Tutorial): a water-dimer calculation and table extraction.
 - [User manual](Manual): inputs, controls, environment conventions and validation.
 - [Installation and patch access](Installation): prerequisites, patching and compilation.
-- [SCS and RI](SCS-and-RI): optional correlation spin scaling and density fitting.
 - [References](References): method papers and selected applications.
 
 ## Patch availability
