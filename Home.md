@@ -26,3 +26,11 @@ and the integration patch are not distributed in this public project. See the
 The [public repository](https://github.com/rgora/HVPT-EDS) contains the helpers,
 illustrative examples and a versioned copy of this documentation. The historical
 wiki versions remain available through page history.
+
+## Finite-field properties
+
+[FF.py](https://github.com/rgora/FF.py) generates separate field jobs and
+aggregates energies/dipoles for numerical derivatives, including interaction-induced
+properties. See the [workflow](Tutorial#independent-finite-field-calculations-with-ffpy)
+and [FF.py theory](https://github.com/rgora/FF.py/blob/master/Theory.md) for formulas
+and current implementation limitations.
